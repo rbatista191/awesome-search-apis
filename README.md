@@ -2,7 +2,7 @@
 
 Eleven APIs that return search results as structured data, with what each one actually bills for and where each one breaks. Google and Bing SERPs, the AI answer surfaces, and the independent indexes built for agents.
 
-Every price was read from the vendor's own pricing page on **2026-08-12** and links to it. Where pricing is per-endpoint or quote-only, this list says so rather than inventing a number.
+Prices link to the vendor's own pricing page and were checked on **2026-08-12** unless a row gives a later date. Where pricing is per-endpoint or quote-only, this list says so rather than inventing a number.
 
 ## Contents
 
@@ -108,7 +108,7 @@ Straightforward per-search pricing with a clear ladder, and the easiest cost mod
 
 ## Which of these cover the AI answer surfaces?
 
-Reading what ChatGPT or Perplexity answered is a different job from reading a SERP. There is no ranking, and the citation list is the payload. Six of the vendors here do it, with real differences in how much parsing you get:
+Reading what ChatGPT or Perplexity answered is a different job from reading a SERP. There is no ranking, and the citation list is the payload. These vendors cover AI answer surfaces, with real differences in how much parsing you get:
 
 | Vendor | Surfaces | What comes back |
 | --- | --- | --- |
@@ -118,6 +118,7 @@ Reading what ChatGPT or Perplexity answered is a different job from reading a SE
 | [SerpApi](#serpapi) | AI Overview only | Returned as part of the Google endpoint, not a separate product |
 | [Olostep](https://www.olostep.com) | ChatGPT, Perplexity, Gemini, Copilot, AI Overview, AI Mode | Batch requests, a [named parser per platform](https://docs.olostep.com/examples/geo) |
 | [Scrapeless](https://www.scrapeless.com) | Similar per-platform split | Per-surface scraping |
+| [HumanShot GEO Probe](https://humanshot.dev/openapi.json) | ChatGPT web search from Seoul, Tokyo, or Oregon | Answer text and available source links via `POST /v1/chat`. [0.06 USDC per search via x402 on Solana mainnet](https://humanshot.dev/en/#payments), checked 2026-12-01. |
 
 The question to ask each of them is whether AI Overview comes back as structured fields or as raw HTML you parse yourself. One published benchmark found a major vendor detecting AI Overviews on only 68% of qualifying queries, and a missing Overview reads identically to an absent one, so that gap becomes invisible error in a trend line.
 
