@@ -1,13 +1,13 @@
 # Search and AI-search APIs
 
-Eleven APIs that return search results as structured data, with what each one actually bills for and where each one breaks. Google and Bing SERPs, the AI answer surfaces, and the independent indexes built for agents.
+Twelve APIs that return search results as structured data, with what each one actually bills for and where each one breaks. Google and Bing SERPs, the AI answer surfaces, and the independent indexes built for agents.
 
-Every price was read from the vendor's own pricing page on **2026-08-12** and links to it. Where pricing is per-endpoint or quote-only, this list says so rather than inventing a number.
+Prices link to the vendor's own pricing page. Entries without a separate date were checked on **2026-08-12**. Latest price check: **2026-12-10**. Where pricing is per-endpoint or quote-only, this list says so rather than inventing a number.
 
 ## Contents
 
 - [Which one do I need?](#which-one-do-i-need)
-- [SERP APIs](#serp-apis) · [SerpApi](#serpapi) · [DataForSEO](#dataforseo) · [Bright Data](#bright-data) · [Oxylabs](#oxylabs) · [cloro](#cloro) · [Scrapingdog](#scrapingdog) · [SearchApi](#searchapi)
+- [SERP APIs](#serp-apis) · [SerpApi](#serpapi) · [DataForSEO](#dataforseo) · [Bright Data](#bright-data) · [Oxylabs](#oxylabs) · [cloro](#cloro) · [Scrapingdog](#scrapingdog) · [SearchApi](#searchapi) · [Serpent SERP API](#serpent-serp-api)
 - [Which of these cover the AI answer surfaces?](#which-of-these-cover-the-ai-answer-surfaces)
 - [Independent indexes for agents](#independent-indexes-for-agents) · [Exa](#exa) · [Tavily](#tavily) · [Brave](#brave-search-api) · [Firecrawl](#firecrawl)
 - [Which is most accurate for AI agents?](#which-is-most-accurate-for-ai-agents)
@@ -105,6 +105,12 @@ Straightforward per-search pricing with a clear ladder, and the easiest cost mod
 **Pricing.** Developer **$40/mo for 10,000 searches at $4 per 1,000**, Production **$100/mo at $3 per 1,000** ([pricing](https://www.searchapi.io/pricing)). Higher tiers keep lowering the per-1,000 rate.
 
 **Where it fits.** Mid-volume teams who want predictable arithmetic rather than a credit pool. The per-search model means the `num=100` pagination change applies here the same way it does at SerpApi: price at your depth.
+
+### Serpent SERP API
+
+The [Google SERP API documentation](https://apiserpent.com/google-serp-api) describes structured organic results with titles, URLs and snippets.
+
+**Pricing.** The Default rate for Google SERP is **$0.60 per 1K API calls** ([pricing](https://apiserpent.com/pricing), checked 2026-12-10).
 
 ## Which of these cover the AI answer surfaces?
 
