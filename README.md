@@ -1,6 +1,6 @@
 # Search and AI-search APIs
 
-Eleven APIs that return search results as structured data, with what each one actually bills for and where each one breaks. Google and Bing SERPs, the AI answer surfaces, and the independent indexes built for agents.
+Eleven APIs that return search results as structured data, with what each one bills for and where each one breaks. Google and Bing SERPs, the AI answer surfaces, and the independent indexes built for agents.
 
 Every price was read from the vendor's own pricing page on **2026-08-12** and links to it. Where pricing is per-endpoint or quote-only, this list says so rather than inventing a number.
 
