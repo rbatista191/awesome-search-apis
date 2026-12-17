@@ -110,7 +110,7 @@ Straightforward per-search pricing with a clear ladder, and the easiest cost mod
 
 The [Google SERP API documentation](https://apiserpent.com/google-serp-api) describes structured organic results with titles, URLs and snippets.
 
-**Pricing.** The Default rate for Google SERP is **$0.60 per 1K API calls** ([pricing](https://apiserpent.com/pricing), checked 2026-12-10).
+**Pricing.** Google SERP starts from **$0.03 per 1K API calls** ([pricing](https://apiserpent.com/pricing), checked 2026-12-17).
 
 ## Which of these cover the AI answer surfaces?
 
