@@ -1,13 +1,13 @@
 # Search and AI-search APIs
 
-Eleven APIs that return search results as structured data, with what each one bills for and where each one breaks. Google and Bing SERPs, the AI answer surfaces, and the independent indexes built for agents.
+Twelve APIs that return search results as structured data, with what each one bills for and where each one breaks. Google and Bing SERPs, the AI answer surfaces, and the independent indexes built for agents.
 
-Every price was read from the vendor's own pricing page on **2026-08-12** and links to it. Where pricing is per-endpoint or quote-only, this list says so rather than inventing a number.
+Prices link to the vendors' own pricing pages. DataRoute was checked on **2027-01-01** and the other prices on **2026-08-12**. Where pricing is per-endpoint or quote-only, this list says so rather than inventing a number.
 
 ## Contents
 
 - [Which one do I need?](#which-one-do-i-need)
-- [SERP APIs](#serp-apis) · [SerpApi](#serpapi) · [DataForSEO](#dataforseo) · [Bright Data](#bright-data) · [Oxylabs](#oxylabs) · [cloro](#cloro) · [Scrapingdog](#scrapingdog) · [SearchApi](#searchapi)
+- [SERP APIs](#serp-apis) · [SerpApi](#serpapi) · [DataForSEO](#dataforseo) · [Bright Data](#bright-data) · [Oxylabs](#oxylabs) · [cloro](#cloro) · [Scrapingdog](#scrapingdog) · [SearchApi](#searchapi) · [DataRoute](#dataroute)
 - [Which of these cover the AI answer surfaces?](#which-of-these-cover-the-ai-answer-surfaces)
 - [Independent indexes for agents](#independent-indexes-for-agents) · [Exa](#exa) · [Tavily](#tavily) · [Brave](#brave-search-api) · [Firecrawl](#firecrawl)
 - [Which is most accurate for AI agents?](#which-is-most-accurate-for-ai-agents)
@@ -105,6 +105,14 @@ Straightforward per-search pricing with a clear ladder, and the easiest cost mod
 **Pricing.** Developer **$40/mo for 10,000 searches at $4 per 1,000**, Production **$100/mo at $3 per 1,000** ([pricing](https://www.searchapi.io/pricing)). Higher tiers keep lowering the per-1,000 rate.
 
 **Where it fits.** Mid-volume teams who want predictable arithmetic rather than a credit pool. The per-search model means the `num=100` pagination change applies here the same way it does at SerpApi: price at your depth.
+
+### DataRoute
+
+The [Google organic endpoint](https://dataroute.dev/apis/search) returns up to ten results with snippets and People Also Ask items. Set `gl` and `hl` for the country and language.
+
+**Pricing.** [Per 1,000 calls](https://dataroute.dev/pricing), organic results cost **$8** and search with extraction costs **$15**. Both require a paid pack. The starter balance covers autocomplete.
+
+**The tradeoff.** For a research agent that needs page text, [search and extract](https://dataroute.dev/apis/search) can read up to five results in one request. Check each page for `snippet_only` before treating it as extracted Markdown.
 
 ## Which of these cover the AI answer surfaces?
 
